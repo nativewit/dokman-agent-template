@@ -14,4 +14,4 @@ mounts = []
 DOKPLOY_URL = "http://host.docker.internal:3000"
 # Dokman API the agent registers with. This is the development environment,
 # matching the release pinned in docker-compose.yml; switch both together.
-DOKMAN_API_URL = "https://dev-app.dokman.dev/api"
+DOKMAN_API_URL = "https://app.dokman.dev/api"
